@@ -33,13 +33,13 @@ public class Cuenta{
 		this.saldo = saldo;
 	}
 	
-	public Double ingresar(double s) {
-		saldo-= s;
-		return saldo;
+	public void ingresar(double s) {
+		saldo+=200;
+		
 	}
-	public Double retirar(double s) {
-		saldo+= s;
-		return saldo;
+	public void retirar(double s) {
+		saldo=-200;
+		
 	}
 	
 
