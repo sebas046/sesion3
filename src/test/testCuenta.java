@@ -16,7 +16,7 @@ class testCuenta {
 
 	@BeforeAll
 	static void setUpBeforeClass() throws Exception {
-		cuenta= new Cuenta(0);
+		cuenta= new Cuenta(0.0);
 	}
 
 	@AfterAll
@@ -25,10 +25,12 @@ class testCuenta {
 
 	@BeforeEach
 	void setUp() throws Exception {
+		cuenta.setSaldo(0.0);
 	}
 
 	@AfterEach
 	void tearDown() throws Exception {
+		
 	}
 
 	@Test

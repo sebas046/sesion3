@@ -5,9 +5,8 @@ public class Cuenta{
 	String titular;
 	double saldo;
 	
-	public void Cuenta(double i) {
+	public Cuenta(double i) {
 		saldo=i;
-		
 	}
 
 	public String getNumero() {
@@ -26,7 +25,7 @@ public class Cuenta{
 		this.titular = titular;
 	}
 
-	public double getSaldo() {
+	public Double getSaldo() {
 		return saldo;
 	}
 
@@ -34,11 +33,13 @@ public class Cuenta{
 		this.saldo = saldo;
 	}
 	
-	public void ingresar(double saldo) {
-		saldo= 200.0;
+	public Double ingresar(double s) {
+		saldo-= s;
+		return saldo;
 	}
-	public void retirar(double saldo) {
-		saldo= -200.0;
+	public Double retirar(double s) {
+		saldo+= s;
+		return saldo;
 	}
 	
 

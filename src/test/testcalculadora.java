@@ -8,32 +8,29 @@ import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
+import pkg.calculadora;
+
 class testcalculadora {
 
 	@Test
-	 void testSuma() {
-		assertEquals(5, testcalculadora.suma(2, 3));
-	}
+    void testSuma() {
+        assertEquals(5,calculadora.suma(2,3));
+    }
 
-	
-
-	@Test
-	 void testresta() throws Exception {
-		assertEquals(1, testcalculadora.resta(4, 3));
-
-	}
-
-	@Test
-	void testMultiplica() throws Exception {
-		assertEquals(6, testcalculadora.multiplica(2, 3));
-
-	}
-
-	@Test
-	void testDivisdir() throws Exception {
-		assertEquals(2, testcalculadora.division(6, 3));
-
-	}
+    @Test
+    void testResta() {
+        assertEquals(1,calculadora.resta(4,3));
+    }
+    
+    @Test
+    void testMultiplica() {
+        assertEquals(6,calculadora.multiplica(2,3));
+    }
+    
+    @Test
+    void testDivide() {
+        assertEquals(2,calculadora.divide(6,3));
+    }
 
 	
 
