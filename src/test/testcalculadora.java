@@ -11,12 +11,14 @@ import org.junit.jupiter.api.Test;
 class testcalculadora {
 
 	@Test
-	static void testSuma() {
+	 void testSuma() {
 		assertEquals(5, testcalculadora.suma(2, 3));
 	}
 
+	
+
 	@Test
-	static void testresta() throws Exception {
+	 void testresta() throws Exception {
 		assertEquals(1, testcalculadora.resta(4, 3));
 
 	}
